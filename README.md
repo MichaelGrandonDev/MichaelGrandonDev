@@ -1,6 +1,7 @@
 # Michael Grandon
 
 **QA Tester & Automation Junior · Full Stack Developer**
+Estudiante de Ing. Informatica
 
 Buenos Aires, Argentina · Disponible remoto
 
